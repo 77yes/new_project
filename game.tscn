@@ -1,0 +1,171 @@
+[gd_scene format=3 uid="uid://be8coax7ux2ix"]
+
+[ext_resource type="PackedScene" uid="uid://bhdqskmk3h5p8" path="res://models/map1.glb" id="1_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://csj8p7yasku23" path="res://hero.tscn" id="2_feb5d"]
+[ext_resource type="PackedScene" uid="uid://1h8kd038mmhq" path="res://enemy.tscn" id="3_feb5d"]
+[ext_resource type="Script" uid="uid://d24rdj0303w7l" path="res://game_over_ui.gd" id="4_fc0e3"]
+[ext_resource type="PackedScene" uid="uid://dsdpoydmx6obt" path="res://finish.tscn" id="5_7jktm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fc0e3"]
+size = Vector3(60, 0.1, 60)
+
+[sub_resource type="FontVariation" id="FontVariation_fc0e3"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7jktm"]
+font = SubResource("FontVariation_fc0e3")
+font_size = 45
+font_color = Color(1, 0.019607844, 0.011764706, 1)
+shadow_size = 10
+shadow_color = Color(0, 0, 0.9882353, 0.92156863)
+
+[sub_resource type="Theme" id="Theme_ryrav"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eow3j"]
+bg_color = Color(0.7396562, 0.1522587, 0.17570913, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="FontVariation" id="FontVariation_j5wjh"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vef74"]
+font = SubResource("FontVariation_j5wjh")
+font_size = 45
+font_color = Color(0.019607844, 0.019607844, 0.9607843, 1)
+shadow_size = 12
+shadow_color = Color(0.95686275, 0.11372549, 0, 0.8666667)
+
+[node name="Node3D" type="Node3D" unique_id=1687479923]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=705021499]
+transform = Transform3D(0.97778326, -0.18135165, 0.10512588, 0, 0.50151074, 0.8651514, -0.2096184, -0.8459306, 0.4903688, 0, 19.710777, 0)
+light_energy = 0.4
+shadow_enabled = true
+
+[node name="land" type="StaticBody3D" parent="." unique_id=1417857602]
+
+[node name="map1" parent="land" unique_id=190455315 instance=ExtResource("1_e2o6t")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="land" unique_id=156165823]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.30797577, -6.8466444, 7.4655457)
+shape = SubResource("BoxShape3D_fc0e3")
+
+[node name="hero" parent="." unique_id=1347737253 instance=ExtResource("2_feb5d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.149502, -6.733693, 32.26969)
+
+[node name="enemy" parent="." unique_id=733196952 instance=ExtResource("3_feb5d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.831861, -6.133336, 28.21246)
+
+[node name="enemy2" parent="." unique_id=1357998490 instance=ExtResource("3_feb5d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.715593, -6.133336, 28.21246)
+
+[node name="enemy3" parent="." unique_id=1680168480 instance=ExtResource("3_feb5d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.356806, -6.133336, 14.465784)
+
+[node name="enemy4" parent="." unique_id=1767430123 instance=ExtResource("3_feb5d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41973305, -6.133336, -2.858265)
+
+[node name="enemy5" parent="." unique_id=410462112 instance=ExtResource("3_feb5d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.649591, -6.133336, -11.489136)
+
+[node name="enemy10" parent="." unique_id=1650931844 instance=ExtResource("3_feb5d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.864603, -6.133336, 22.715475)
+
+[node name="enemy6" parent="." unique_id=419905614 instance=ExtResource("3_feb5d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.41385, -6.133336, 7.63251)
+
+[node name="enemy7" parent="." unique_id=1496378495 instance=ExtResource("3_feb5d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.886473, -6.133336, 7.203332)
+
+[node name="enemy8" parent="." unique_id=1510761244 instance=ExtResource("3_feb5d")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20.715687, -6.133336, 14.303237)
+
+[node name="enemy9" parent="." unique_id=1090930322 instance=ExtResource("3_feb5d")]
+transform = Transform3D(0.9757108, 0, -0.21906295, 0, 1, 0, 0.21906295, 0, 0.9757108, 26.167648, -6.133336, -13.270957)
+
+[node name="GameOverUI" type="CanvasLayer" parent="." unique_id=110971444]
+script = ExtResource("4_fc0e3")
+
+[node name="ColorRect" type="ColorRect" parent="GameOverUI" unique_id=771972775]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.00069389754, 0.00069389766, 0.0006938976, 1)
+
+[node name="Label" type="Label" parent="GameOverUI/ColorRect" unique_id=596368282]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -167.5
+offset_top = -31.5
+offset_right = 167.5
+offset_bottom = 31.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Ви програли!"
+label_settings = SubResource("LabelSettings_7jktm")
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="Button" type="Button" parent="GameOverUI/ColorRect" unique_id=1281957801]
+process_mode = 3
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -58.0
+offset_right = 150.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_ryrav")
+theme_override_colors/font_color = Color(0.03137255, 0.011764706, 0.9882353, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_eow3j")
+text = "Рестарт"
+clip_text = true
+icon_alignment = 1
+
+[node name="YouWinUI" type="CanvasLayer" parent="." unique_id=898011358]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="YouWinUI" unique_id=555625939]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 0.08627451, 1)
+
+[node name="Label" type="Label" parent="YouWinUI/ColorRect" unique_id=1875286069]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -281.5
+offset_top = -31.5
+offset_right = 281.5
+offset_bottom = 31.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Вітаємо з перемогою!"
+label_settings = SubResource("LabelSettings_vef74")
+uppercase = true
+
+[node name="FINISH" parent="." unique_id=607460373 instance=ExtResource("5_7jktm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.553398, -6.5315084, -19.69732)
+
+[connection signal="pressed" from="GameOverUI/ColorRect/Button" to="GameOverUI" method="_on_button_pressed"]

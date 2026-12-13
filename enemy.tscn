@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://1h8kd038mmhq"]
+
+[ext_resource type="Script" uid="uid://ctlb5upkuqyyv" path="res://enemy.gd" id="1_4gyqm"]
+[ext_resource type="PackedScene" uid="uid://53r0b3u5v1y8" path="res://models/monster.glb" id="2_qi2p4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iifgy"]
+size = Vector3(2.989502, 2.9032593, 2.050537)
+
+[node name="enemy" type="CharacterBody3D" unique_id=733196952]
+script = ExtResource("1_4gyqm")
+
+[node name="monster" parent="." unique_id=584123203 instance=ExtResource("2_qi2p4")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2096634993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39050293, 1.434967, -0.14978027)
+shape = SubResource("BoxShape3D_iifgy")

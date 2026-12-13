@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://csj8p7yasku23"]
+
+[ext_resource type="PackedScene" uid="uid://cw1kq8gamqgf0" path="res://models/new_cat.glb" id="1_780bu"]
+[ext_resource type="Script" uid="uid://dqa242a5385lq" path="res://hero.gd" id="1_p1r5x"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xpv8o"]
+size = Vector3(1.0025902, 0.6798363, 0.6706867)
+
+[node name="hero" type="CharacterBody3D" unique_id=1347737253]
+script = ExtResource("1_p1r5x")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1299413680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08278847, 0.33958244, -0.00023812056)
+shape = SubResource("BoxShape3D_xpv8o")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1072399165]
+transform = Transform3D(-4.371139e-08, 0.2923717, -0.9563048, 0, 0.9563048, 0.2923717, 1, 1.2779973e-08, -4.180141e-08, -0.35461202, 0.9186676, 0)
+
+[node name="new_cat" parent="." unique_id=1569852602 instance=ExtResource("1_780bu")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2.5, 0, 0, 0)
